@@ -1,0 +1,4 @@
+# Solo se copian docker/mysql/ y app/db/schema.sql: el resto no se envía a Docker.
+venv
+frontend/node_modules
+.env

@@ -1,0 +1,6 @@
+fastapi[standard]==0.165.0
+# MySQL 8 con SQL nativo (sin ORM). cryptography la pide PyMySQL para el
+# método de autenticación por defecto de MySQL 8 (caching_sha2_password).
+sqlalchemy==2.1.9
+pymysql==1.2.4
+cryptography==51.0.0
